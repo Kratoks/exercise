@@ -1,0 +1,22 @@
+# Wedding Day Master Timeline - Saturday, June 14
+
+- 9:00 AM: Hair & makeup starts in Suite 402 (Harbor Hotel)
+- 11:30 AM: Bridal party lunch delivered
+- 1:30 PM: Photographer Clara arrives for getting-ready photos
+- 2:00 PM: Cake & dessert delivery at Garden Pavilion; DJ Rico setup
+- 3:15 PM: First look by the willow tree
+- 3:45 PM: Family portraits; first guest shuttle leaves Harbor Hotel
+- 4:00 PM: Second guest shuttle leaves Harbor Hotel
+- 4:30 PM: Ceremony begins on south lawn
+- 5:00 PM: Cocktail hour on stone terrace
+- 6:00 PM: Guests seated inside Garden Pavilion; grand entrance
+- 6:15 PM: Dinner service begins
+- 6:30 PM: Couple golden hour portraits (20 minutes)
+- 7:30 PM: Toasts (Best Man, Maid of Honor, Parents)
+- 8:00 PM: First dance & parent dances; dessert table opens
+- 8:15 PM: Cake cutting
+- 8:30 PM - 10:45 PM: Open dancing
+- 9:30 PM: Late-night sliders; first return shuttle
+- 10:30 PM: Last call at bar; second return shuttle
+- 10:50 PM: Ribbon wand send-off
+- 11:15 PM: Final shuttle departs; cleanup crew finishes

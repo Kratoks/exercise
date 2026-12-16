@@ -1,0 +1,21 @@
+room_num,guest_household,check_in,check_out,room_type,status,notes
+1,Frank & Rose Rossi,2026-06-12,2026-06-15,King Suite,Booked,Near elevator for Grandma Rosa
+2,Carla & Joe Conti,2026-06-12,2026-06-15,King Suite,Booked,Bridal family
+3,Tina Rossi & Family (incl. Maya),2026-06-12,2026-06-15,Double Queen,Booked,Requested mini-fridge
+4,Luca Rossi,2026-06-12,2026-06-15,King,Booked,Groomsman
+5,Aunt Linda Conti,2026-06-13,2026-06-15,King,Booked,Quiet floor requested
+6,Uncle Sal & Aunt Maria,2026-06-13,2026-06-15,King,Booked,Confirmed
+7,Cousin Vince,2026-06-13,2026-06-15,King,Booked,Confirmed
+8,Chloe & Sam Bennett,2026-06-12,2026-06-15,King,Booked,Bridesmaid
+9,Devon Brooks,2026-06-13,2026-06-15,King,Booked,College friend
+10,Priya Patel,2026-06-13,2026-06-15,King,Booked,College friend
+11,Moretti Family,2026-06-13,2026-06-15,Double Queen,Booked,Confirmed
+12,DeLuca Family,2026-06-13,2026-06-15,Double Queen,Booked,Confirmed
+13,Ferraro Household,2026-06-13,2026-06-15,King,Booked,Confirmed
+14,Bianchi Household,2026-06-13,2026-06-15,King,Booked,Confirmed
+15,Greco Household,2026-06-13,2026-06-15,King,Booked,Confirmed
+16,Marino Household,2026-06-13,2026-06-15,King,Booked,Confirmed
+17,Giordano Household,2026-06-13,2026-06-15,King,Booked,Confirmed
+18,Mancini Household,2026-06-13,2026-06-15,King,Booked,Confirmed
+19,UNASSIGNED,2026-06-13,2026-06-15,King,Open,Block cutoff date is May 24 - 2 rooms left
+20,UNASSIGNED,2026-06-13,2026-06-15,Double Queen,Open,Block cutoff date is May 24 - release if unused
