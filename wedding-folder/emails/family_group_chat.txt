@@ -14,449 +14,249 @@
 [2026-05-01 09:36] Marco: We land at 1:20 PM on Delta, let's meet at baggage claim!
 [2026-05-01 16:49] Mom (Rose Rossi): Is there a shuttle from the hotel to Garden Pavilion on Saturday?
 [2026-05-01 11:02] Dad (Frank Rossi): Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
-[2026-05-01 18:15] Mom (Carla Conti): That is so helpful, thank you Elena and Marco!
-[2026-05-01 13:28] Aunt Linda: Are kids invited to the ceremony and reception?
-[2026-05-01 20:41] Uncle Sal: Yes, immediate family kids are invited and we have kids pasta meals for them.
-[2026-05-01 15:54] Luca (Marco's brother): Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
-[2026-05-01 10:07] Tina (Marco's sister): Aww that is adorable! Tell her we can't wait to see her.
-[2026-05-01 17:20] Cousin Vince: Quick question: is the ceremony on grass? Wondering about heels.
-[2026-05-01 12:33] Bridesmaid Chloe: Yes, the ceremony is on the south lawn, so block heels or wedges are best.
-[2026-05-01 19:46] Elena: Good thing I asked! Switching to wedges.
-[2026-05-01 14:59] Marco: Does anyone have the address for Garden Pavilion handy?
-[2026-05-01 09:12] Mom (Rose Rossi): It is 420 Meadow Lane, right next to the botanical gardens.
-[2026-05-01 16:25] Dad (Frank Rossi): Wait, I saw something on Facebook about a pipe burst at a ballroom?
+[2026-05-02 18:15] Mom (Carla Conti): That is so helpful, thank you Elena and Marco!
+[2026-05-02 13:28] Aunt Linda: Are kids invited to the ceremony and reception?
+[2026-05-02 20:41] Uncle Sal: Yes, immediate family kids are invited and we have kids pasta meals for them.
+[2026-05-02 15:54] Luca (Marco's brother): Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
+[2026-05-02 10:07] Tina (Marco's sister): Aww that is adorable! Tell her we can't wait to see her.
+[2026-05-02 17:20] Cousin Vince: Quick question: is the ceremony on grass? Wondering about heels.
+[2026-05-02 12:33] Bridesmaid Chloe: Yes, the ceremony is on the south lawn, so block heels or wedges are best.
+[2026-05-02 19:46] Elena: Good thing I asked! Switching to wedges.
+[2026-05-02 14:59] Marco: Does anyone have the address for Garden Pavilion handy?
+[2026-05-02 09:12] Mom (Rose Rossi): It is 420 Meadow Lane, right next to the botanical gardens.
+[2026-05-02 16:25] Dad (Frank Rossi): Wait, I saw something on Facebook about a pipe burst at a ballroom?
 [2026-05-02 11:38] Mom (Carla Conti): That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
 [2026-05-02 18:51] Aunt Linda: Phew, glad to hear it!
 [2026-05-02 13:04] Uncle Sal: Who is bringing Grandma Rosa from the hotel?
-[2026-05-02 20:17] Luca (Marco's brother): Frank and I are driving her directly to the east entrance where the ramp is.
-[2026-05-02 15:30] Tina (Marco's sister): Perfect, the venue confirmed the ramp is smooth and right next to Table 1.
-[2026-05-02 10:43] Cousin Vince: Can we request a song for the DJ?
-[2026-05-02 17:56] Bridesmaid Chloe: Sure! Text Marco your song requests before June 5.
-[2026-05-02 12:09] Elena: I am requesting 'September' by Earth, Wind & Fire!
-[2026-05-02 19:22] Marco: Already on the list!
-[2026-05-02 14:35] Mom (Rose Rossi): What about 'Dancing Queen'?
-[2026-05-02 09:48] Dad (Frank Rossi): Definitely on the list!
-[2026-05-02 16:01] Mom (Carla Conti): Please tell me we are not doing the Chicken Dance.
-[2026-05-02 11:14] Aunt Linda: Haha no, Elena banned the Chicken Dance and the Macarena.
-[2026-05-02 18:27] Uncle Sal: Thank goodness.
-[2026-05-02 13:40] Luca (Marco's brother): Is there a Sunday brunch the morning after?
-[2026-05-02 20:53] Tina (Marco's sister): Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
-[2026-05-02 15:06] Cousin Vince: Sounds lovely. We have a 2 PM flight so that works out nicely.
-[2026-05-02 10:19] Bridesmaid Chloe: Just mailed our RSVP card! Sorry it took a few days.
-[2026-05-02 17:32] Elena: No worries at all, got you down for chicken and salmon.
-[2026-05-02 12:45] Marco: Wait, did I pick chicken or salmon? I forgot.
-[2026-05-02 19:58] Mom (Rose Rossi): You picked salmon, Sal!
-[2026-05-02 14:11] Dad (Frank Rossi): Great, love salmon.
-[2026-05-02 09:24] Mom (Carla Conti): Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
-[2026-05-02 16:37] Aunt Linda: Got it, I will grab mine after work.
-[2026-05-02 11:50] Uncle Sal: Can I bring my camera to take candid shots?
-[2026-05-02 18:03] Luca (Marco's brother): Sure during reception, just please keep phones and cameras tucked away during the ceremony.
-[2026-05-03 13:16] Tina (Marco's sister): Of course, unplugged ceremony!
-[2026-05-03 20:29] Cousin Vince: How is the weather looking for mid-June usually?
-[2026-05-03 15:42] Bridesmaid Chloe: Usually mid-70s and sunny, and we have a backup tent on hold just in case.
-[2026-05-03 10:55] Elena: Always good to have a backup plan.
-[2026-05-03 17:08] Marco: Elena, do you need any help stuffing the welcome bags on Friday?
-[2026-05-03 12:21] Mom (Rose Rossi): Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
-[2026-05-03 19:34] Dad (Frank Rossi): I will bring snacks for the assembly crew.
-[2026-05-03 14:47] Mom (Carla Conti): Only 4 weeks left!! So excited for you two!
-[2026-05-03 09:00] Aunt Linda: Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
-[2026-05-03 16:13] Uncle Sal: Just booked ours! We arrive Friday afternoon around 3 PM.
-[2026-05-03 11:26] Luca (Marco's brother): Can someone remind me what time the rehearsal dinner starts on June 13?
-[2026-05-03 18:39] Tina (Marco's sister): Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
-[2026-05-03 13:52] Cousin Vince: Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
-[2026-05-03 20:05] Bridesmaid Chloe: Yes! Already checked with them and they have gluten-free penne.
-[2026-05-03 15:18] Elena: What is the dress code again? Semi-formal or cocktail?
-[2026-05-03 10:31] Marco: Cocktail or garden formal! Light fabrics are great since June can be warm.
-[2026-05-03 17:44] Mom (Rose Rossi): Should I wear a tie? I hate ties in June.
-[2026-05-03 12:57] Dad (Frank Rossi): Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
-[2026-05-03 19:10] Mom (Carla Conti): Just picked up my dress from the tailor, it fits great!
-[2026-05-03 14:23] Aunt Linda: Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
-[2026-05-03 09:36] Uncle Sal: We land at 1:20 PM on Delta, let's meet at baggage claim!
-[2026-05-03 16:49] Luca (Marco's brother): Is there a shuttle from the hotel to Garden Pavilion on Saturday?
-[2026-05-03 11:02] Tina (Marco's sister): Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
-[2026-05-03 18:15] Cousin Vince: That is so helpful, thank you Elena and Marco!
-[2026-05-03 13:28] Bridesmaid Chloe: Are kids invited to the ceremony and reception?
-[2026-05-04 20:41] Elena: Yes, immediate family kids are invited and we have kids pasta meals for them.
-[2026-05-04 15:54] Marco: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
-[2026-05-04 10:07] Mom (Rose Rossi): Aww that is adorable! Tell her we can't wait to see her.
-[2026-05-04 17:20] Dad (Frank Rossi): Quick question: is the ceremony on grass? Wondering about heels.
-[2026-05-04 12:33] Mom (Carla Conti): Yes, the ceremony is on the south lawn, so block heels or wedges are best.
-[2026-05-04 19:46] Aunt Linda: Good thing I asked! Switching to wedges.
-[2026-05-04 14:59] Uncle Sal: Does anyone have the address for Garden Pavilion handy?
-[2026-05-04 09:12] Luca (Marco's brother): It is 420 Meadow Lane, right next to the botanical gardens.
-[2026-05-04 16:25] Tina (Marco's sister): Wait, I saw something on Facebook about a pipe burst at a ballroom?
-[2026-05-04 11:38] Cousin Vince: That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
-[2026-05-04 18:51] Bridesmaid Chloe: Phew, glad to hear it!
-[2026-05-04 13:04] Elena: Who is bringing Grandma Rosa from the hotel?
-[2026-05-04 20:17] Marco: Frank and I are driving her directly to the east entrance where the ramp is.
-[2026-05-04 15:30] Mom (Rose Rossi): Perfect, the venue confirmed the ramp is smooth and right next to Table 1.
-[2026-05-04 10:43] Dad (Frank Rossi): Can we request a song for the DJ?
-[2026-05-04 17:56] Mom (Carla Conti): Sure! Text Marco your song requests before June 5.
-[2026-05-04 12:09] Aunt Linda: I am requesting 'September' by Earth, Wind & Fire!
-[2026-05-04 19:22] Uncle Sal: Already on the list!
-[2026-05-04 14:35] Luca (Marco's brother): What about 'Dancing Queen'?
-[2026-05-04 09:48] Tina (Marco's sister): Definitely on the list!
-[2026-05-04 16:01] Cousin Vince: Please tell me we are not doing the Chicken Dance.
-[2026-05-04 11:14] Bridesmaid Chloe: Haha no, Elena banned the Chicken Dance and the Macarena.
-[2026-05-04 18:27] Elena: Thank goodness.
-[2026-05-04 13:40] Marco: Is there a Sunday brunch the morning after?
-[2026-05-04 20:53] Mom (Rose Rossi): Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
-[2026-05-04 15:06] Dad (Frank Rossi): Sounds lovely. We have a 2 PM flight so that works out nicely.
-[2026-05-05 10:19] Mom (Carla Conti): Just mailed our RSVP card! Sorry it took a few days.
-[2026-05-05 17:32] Aunt Linda: No worries at all, got you down for chicken and salmon.
-[2026-05-05 12:45] Uncle Sal: Wait, did I pick chicken or salmon? I forgot.
-[2026-05-05 19:58] Luca (Marco's brother): You picked salmon, Sal!
-[2026-05-05 14:11] Tina (Marco's sister): Great, love salmon.
-[2026-05-05 09:24] Cousin Vince: Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
-[2026-05-05 16:37] Bridesmaid Chloe: Got it, I will grab mine after work.
-[2026-05-05 11:50] Elena: Can I bring my camera to take candid shots?
-[2026-05-05 18:03] Marco: Sure during reception, just please keep phones and cameras tucked away during the ceremony.
-[2026-05-05 13:16] Mom (Rose Rossi): Of course, unplugged ceremony!
-[2026-05-05 20:29] Dad (Frank Rossi): How is the weather looking for mid-June usually?
-[2026-05-05 15:42] Mom (Carla Conti): Usually mid-70s and sunny, and we have a backup tent on hold just in case.
-[2026-05-05 10:55] Aunt Linda: Always good to have a backup plan.
-[2026-05-05 17:08] Uncle Sal: Elena, do you need any help stuffing the welcome bags on Friday?
-[2026-05-05 12:21] Luca (Marco's brother): Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
-[2026-05-05 19:34] Tina (Marco's sister): I will bring snacks for the assembly crew.
-[2026-05-05 14:47] Cousin Vince: Only 4 weeks left!! So excited for you two!
-[2026-05-05 09:00] Bridesmaid Chloe: Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
-[2026-05-05 16:13] Elena: Just booked ours! We arrive Friday afternoon around 3 PM.
-[2026-05-05 11:26] Marco: Can someone remind me what time the rehearsal dinner starts on June 13?
-[2026-05-05 18:39] Mom (Rose Rossi): Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
-[2026-05-05 13:52] Dad (Frank Rossi): Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
-[2026-05-05 20:05] Mom (Carla Conti): Yes! Already checked with them and they have gluten-free penne.
-[2026-05-05 15:18] Aunt Linda: What is the dress code again? Semi-formal or cocktail?
-[2026-05-05 10:31] Uncle Sal: Cocktail or garden formal! Light fabrics are great since June can be warm.
-[2026-05-06 17:44] Luca (Marco's brother): Should I wear a tie? I hate ties in June.
-[2026-05-06 12:57] Tina (Marco's sister): Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
-[2026-05-06 19:10] Cousin Vince: Just picked up my dress from the tailor, it fits great!
-[2026-05-06 14:23] Bridesmaid Chloe: Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
-[2026-05-06 09:36] Elena: We land at 1:20 PM on Delta, let's meet at baggage claim!
-[2026-05-06 16:49] Marco: Is there a shuttle from the hotel to Garden Pavilion on Saturday?
-[2026-05-06 11:02] Mom (Rose Rossi): Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
-[2026-05-06 18:15] Dad (Frank Rossi): That is so helpful, thank you Elena and Marco!
-[2026-05-06 13:28] Mom (Carla Conti): Are kids invited to the ceremony and reception?
-[2026-05-06 20:41] Aunt Linda: Yes, immediate family kids are invited and we have kids pasta meals for them.
-[2026-05-06 15:54] Uncle Sal: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
-[2026-05-06 10:07] Luca (Marco's brother): Aww that is adorable! Tell her we can't wait to see her.
-[2026-05-06 17:20] Tina (Marco's sister): Quick question: is the ceremony on grass? Wondering about heels.
-[2026-05-06 12:33] Cousin Vince: Yes, the ceremony is on the south lawn, so block heels or wedges are best.
-[2026-05-06 19:46] Bridesmaid Chloe: Good thing I asked! Switching to wedges.
-[2026-05-06 14:59] Elena: Does anyone have the address for Garden Pavilion handy?
-[2026-05-06 09:12] Marco: It is 420 Meadow Lane, right next to the botanical gardens.
-[2026-05-06 16:25] Mom (Rose Rossi): Wait, I saw something on Facebook about a pipe burst at a ballroom?
-[2026-05-06 11:38] Dad (Frank Rossi): That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
-[2026-05-06 18:51] Mom (Carla Conti): Phew, glad to hear it!
-[2026-05-06 13:04] Aunt Linda: Who is bringing Grandma Rosa from the hotel?
-[2026-05-06 20:17] Uncle Sal: Frank and I are driving her directly to the east entrance where the ramp is.
-[2026-05-06 15:30] Luca (Marco's brother): Perfect, the venue confirmed the ramp is smooth and right next to Table 1.
-[2026-05-06 10:43] Tina (Marco's sister): Can we request a song for the DJ?
-[2026-05-06 17:56] Cousin Vince: Sure! Text Marco your song requests before June 5.
-[2026-05-06 12:09] Bridesmaid Chloe: I am requesting 'September' by Earth, Wind & Fire!
-[2026-05-07 19:22] Elena: Already on the list!
-[2026-05-07 14:35] Marco: What about 'Dancing Queen'?
-[2026-05-07 09:48] Mom (Rose Rossi): Definitely on the list!
-[2026-05-07 16:01] Dad (Frank Rossi): Please tell me we are not doing the Chicken Dance.
-[2026-05-07 11:14] Mom (Carla Conti): Haha no, Elena banned the Chicken Dance and the Macarena.
-[2026-05-07 18:27] Aunt Linda: Thank goodness.
-[2026-05-07 13:40] Uncle Sal: Is there a Sunday brunch the morning after?
-[2026-05-07 20:53] Luca (Marco's brother): Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
-[2026-05-07 15:06] Tina (Marco's sister): Sounds lovely. We have a 2 PM flight so that works out nicely.
-[2026-05-07 10:19] Cousin Vince: Just mailed our RSVP card! Sorry it took a few days.
-[2026-05-07 17:32] Bridesmaid Chloe: No worries at all, got you down for chicken and salmon.
-[2026-05-07 12:45] Elena: Wait, did I pick chicken or salmon? I forgot.
-[2026-05-07 19:58] Marco: You picked salmon, Sal!
-[2026-05-07 14:11] Mom (Rose Rossi): Great, love salmon.
-[2026-05-07 09:24] Dad (Frank Rossi): Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
-[2026-05-07 16:37] Mom (Carla Conti): Got it, I will grab mine after work.
-[2026-05-07 11:50] Aunt Linda: Can I bring my camera to take candid shots?
-[2026-05-07 18:03] Uncle Sal: Sure during reception, just please keep phones and cameras tucked away during the ceremony.
-[2026-05-07 13:16] Luca (Marco's brother): Of course, unplugged ceremony!
-[2026-05-07 20:29] Tina (Marco's sister): How is the weather looking for mid-June usually?
-[2026-05-07 15:42] Cousin Vince: Usually mid-70s and sunny, and we have a backup tent on hold just in case.
-[2026-05-07 10:55] Bridesmaid Chloe: Always good to have a backup plan.
-[2026-05-07 17:08] Elena: Elena, do you need any help stuffing the welcome bags on Friday?
-[2026-05-07 12:21] Marco: Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
-[2026-05-07 19:34] Mom (Rose Rossi): I will bring snacks for the assembly crew.
-[2026-05-08 14:47] Dad (Frank Rossi): Only 4 weeks left!! So excited for you two!
-[2026-05-08 09:00] Mom (Carla Conti): Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
-[2026-05-08 16:13] Aunt Linda: Just booked ours! We arrive Friday afternoon around 3 PM.
-[2026-05-08 11:26] Uncle Sal: Can someone remind me what time the rehearsal dinner starts on June 13?
-[2026-05-08 18:39] Luca (Marco's brother): Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
-[2026-05-08 13:52] Tina (Marco's sister): Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
-[2026-05-08 20:05] Cousin Vince: Yes! Already checked with them and they have gluten-free penne.
-[2026-05-08 15:18] Bridesmaid Chloe: What is the dress code again? Semi-formal or cocktail?
-[2026-05-08 10:31] Elena: Cocktail or garden formal! Light fabrics are great since June can be warm.
-[2026-05-08 17:44] Marco: Should I wear a tie? I hate ties in June.
-[2026-05-08 12:57] Mom (Rose Rossi): Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
-[2026-05-08 19:10] Dad (Frank Rossi): Just picked up my dress from the tailor, it fits great!
-[2026-05-08 14:23] Mom (Carla Conti): Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
-[2026-05-08 09:36] Aunt Linda: We land at 1:20 PM on Delta, let's meet at baggage claim!
-[2026-05-08 16:49] Uncle Sal: Is there a shuttle from the hotel to Garden Pavilion on Saturday?
-[2026-05-08 11:02] Luca (Marco's brother): Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
-[2026-05-08 18:15] Tina (Marco's sister): That is so helpful, thank you Elena and Marco!
-[2026-05-08 13:28] Cousin Vince: Are kids invited to the ceremony and reception?
-[2026-05-08 20:41] Bridesmaid Chloe: Yes, immediate family kids are invited and we have kids pasta meals for them.
-[2026-05-08 15:54] Elena: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
-[2026-05-08 10:07] Marco: Aww that is adorable! Tell her we can't wait to see her.
-[2026-05-08 17:20] Mom (Rose Rossi): Quick question: is the ceremony on grass? Wondering about heels.
-[2026-05-08 12:33] Dad (Frank Rossi): Yes, the ceremony is on the south lawn, so block heels or wedges are best.
-[2026-05-08 19:46] Mom (Carla Conti): Good thing I asked! Switching to wedges.
-[2026-05-08 14:59] Aunt Linda: Does anyone have the address for Garden Pavilion handy?
-[2026-05-08 09:12] Uncle Sal: It is 420 Meadow Lane, right next to the botanical gardens.
-[2026-05-09 16:25] Luca (Marco's brother): Wait, I saw something on Facebook about a pipe burst at a ballroom?
-[2026-05-09 11:38] Tina (Marco's sister): That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
-[2026-05-09 18:51] Cousin Vince: Phew, glad to hear it!
-[2026-05-09 13:04] Bridesmaid Chloe: Who is bringing Grandma Rosa from the hotel?
-[2026-05-09 20:17] Elena: Frank and I are driving her directly to the east entrance where the ramp is.
-[2026-05-09 15:30] Marco: Perfect, the venue confirmed the ramp is smooth and right next to Table 1.
-[2026-05-09 10:43] Mom (Rose Rossi): Can we request a song for the DJ?
-[2026-05-09 17:56] Dad (Frank Rossi): Sure! Text Marco your song requests before June 5.
-[2026-05-09 12:09] Mom (Carla Conti): I am requesting 'September' by Earth, Wind & Fire!
-[2026-05-09 19:22] Aunt Linda: Already on the list!
-[2026-05-09 14:35] Uncle Sal: What about 'Dancing Queen'?
-[2026-05-09 09:48] Luca (Marco's brother): Definitely on the list!
-[2026-05-09 16:01] Tina (Marco's sister): Please tell me we are not doing the Chicken Dance.
-[2026-05-09 11:14] Cousin Vince: Haha no, Elena banned the Chicken Dance and the Macarena.
-[2026-05-09 18:27] Bridesmaid Chloe: Thank goodness.
-[2026-05-09 13:40] Elena: Is there a Sunday brunch the morning after?
-[2026-05-09 20:53] Marco: Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
-[2026-05-09 15:06] Mom (Rose Rossi): Sounds lovely. We have a 2 PM flight so that works out nicely.
-[2026-05-09 10:19] Dad (Frank Rossi): Just mailed our RSVP card! Sorry it took a few days.
-[2026-05-09 17:32] Mom (Carla Conti): No worries at all, got you down for chicken and salmon.
-[2026-05-09 12:45] Aunt Linda: Wait, did I pick chicken or salmon? I forgot.
-[2026-05-09 19:58] Uncle Sal: You picked salmon, Sal!
-[2026-05-09 14:11] Luca (Marco's brother): Great, love salmon.
-[2026-05-09 09:24] Tina (Marco's sister): Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
-[2026-05-09 16:37] Cousin Vince: Got it, I will grab mine after work.
-[2026-05-10 11:50] Bridesmaid Chloe: Can I bring my camera to take candid shots?
-[2026-05-10 18:03] Elena: Sure during reception, just please keep phones and cameras tucked away during the ceremony.
-[2026-05-10 13:16] Marco: Of course, unplugged ceremony!
-[2026-05-10 20:29] Mom (Rose Rossi): How is the weather looking for mid-June usually?
-[2026-05-10 15:42] Dad (Frank Rossi): Usually mid-70s and sunny, and we have a backup tent on hold just in case.
-[2026-05-10 10:55] Mom (Carla Conti): Always good to have a backup plan.
-[2026-05-10 17:08] Aunt Linda: Elena, do you need any help stuffing the welcome bags on Friday?
-[2026-05-10 12:21] Uncle Sal: Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
-[2026-05-10 19:34] Luca (Marco's brother): I will bring snacks for the assembly crew.
-[2026-05-10 14:47] Tina (Marco's sister): Only 4 weeks left!! So excited for you two!
-[2026-05-10 09:00] Cousin Vince: Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
-[2026-05-10 16:13] Bridesmaid Chloe: Just booked ours! We arrive Friday afternoon around 3 PM.
-[2026-05-10 11:26] Elena: Can someone remind me what time the rehearsal dinner starts on June 13?
-[2026-05-10 18:39] Marco: Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
-[2026-05-10 13:52] Mom (Rose Rossi): Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
-[2026-05-10 20:05] Dad (Frank Rossi): Yes! Already checked with them and they have gluten-free penne.
-[2026-05-10 15:18] Mom (Carla Conti): What is the dress code again? Semi-formal or cocktail?
-[2026-05-10 10:31] Aunt Linda: Cocktail or garden formal! Light fabrics are great since June can be warm.
-[2026-05-10 17:44] Uncle Sal: Should I wear a tie? I hate ties in June.
-[2026-05-10 12:57] Luca (Marco's brother): Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
-[2026-05-10 19:10] Tina (Marco's sister): Just picked up my dress from the tailor, it fits great!
-[2026-05-10 14:23] Cousin Vince: Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
-[2026-05-10 09:36] Bridesmaid Chloe: We land at 1:20 PM on Delta, let's meet at baggage claim!
-[2026-05-10 16:49] Elena: Is there a shuttle from the hotel to Garden Pavilion on Saturday?
-[2026-05-10 11:02] Marco: Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
-[2026-05-10 18:15] Mom (Rose Rossi): That is so helpful, thank you Elena and Marco!
-[2026-05-11 13:28] Dad (Frank Rossi): Are kids invited to the ceremony and reception?
-[2026-05-11 20:41] Mom (Carla Conti): Yes, immediate family kids are invited and we have kids pasta meals for them.
-[2026-05-11 15:54] Aunt Linda: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
-[2026-05-11 10:07] Uncle Sal: Aww that is adorable! Tell her we can't wait to see her.
-[2026-05-11 17:20] Luca (Marco's brother): Quick question: is the ceremony on grass? Wondering about heels.
-[2026-05-11 12:33] Tina (Marco's sister): Yes, the ceremony is on the south lawn, so block heels or wedges are best.
-[2026-05-11 19:46] Cousin Vince: Good thing I asked! Switching to wedges.
-[2026-05-11 14:59] Bridesmaid Chloe: Does anyone have the address for Garden Pavilion handy?
-[2026-05-11 09:12] Elena: It is 420 Meadow Lane, right next to the botanical gardens.
-[2026-05-11 16:25] Marco: Wait, I saw something on Facebook about a pipe burst at a ballroom?
-[2026-05-11 11:38] Mom (Rose Rossi): That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
-[2026-05-11 18:51] Dad (Frank Rossi): Phew, glad to hear it!
-[2026-05-11 13:04] Mom (Carla Conti): Who is bringing Grandma Rosa from the hotel?
-[2026-05-11 20:17] Aunt Linda: Frank and I are driving her directly to the east entrance where the ramp is.
-[2026-05-11 15:30] Uncle Sal: Perfect, the venue confirmed the ramp is smooth and right next to Table 1.
-[2026-05-11 10:43] Luca (Marco's brother): Can we request a song for the DJ?
-[2026-05-11 17:56] Tina (Marco's sister): Sure! Text Marco your song requests before June 5.
-[2026-05-11 12:09] Cousin Vince: I am requesting 'September' by Earth, Wind & Fire!
-[2026-05-11 19:22] Bridesmaid Chloe: Already on the list!
-[2026-05-11 14:35] Elena: What about 'Dancing Queen'?
-[2026-05-11 09:48] Marco: Definitely on the list!
-[2026-05-11 16:01] Mom (Rose Rossi): Please tell me we are not doing the Chicken Dance.
-[2026-05-11 11:14] Dad (Frank Rossi): Haha no, Elena banned the Chicken Dance and the Macarena.
-[2026-05-11 18:27] Mom (Carla Conti): Thank goodness.
-[2026-05-11 13:40] Aunt Linda: Is there a Sunday brunch the morning after?
-[2026-05-11 20:53] Uncle Sal: Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
-[2026-05-12 15:06] Luca (Marco's brother): Sounds lovely. We have a 2 PM flight so that works out nicely.
-[2026-05-12 10:19] Tina (Marco's sister): Just mailed our RSVP card! Sorry it took a few days.
-[2026-05-12 17:32] Cousin Vince: No worries at all, got you down for chicken and salmon.
-[2026-05-12 12:45] Bridesmaid Chloe: Wait, did I pick chicken or salmon? I forgot.
-[2026-05-12 19:58] Elena: You picked salmon, Sal!
-[2026-05-12 14:11] Marco: Great, love salmon.
-[2026-05-12 09:24] Mom (Rose Rossi): Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
-[2026-05-12 16:37] Dad (Frank Rossi): Got it, I will grab mine after work.
-[2026-05-12 11:50] Mom (Carla Conti): Can I bring my camera to take candid shots?
-[2026-05-12 18:03] Aunt Linda: Sure during reception, just please keep phones and cameras tucked away during the ceremony.
-[2026-05-12 13:16] Uncle Sal: Of course, unplugged ceremony!
-[2026-05-12 20:29] Luca (Marco's brother): How is the weather looking for mid-June usually?
-[2026-05-12 15:42] Tina (Marco's sister): Usually mid-70s and sunny, and we have a backup tent on hold just in case.
-[2026-05-12 10:55] Cousin Vince: Always good to have a backup plan.
-[2026-05-12 17:08] Bridesmaid Chloe: Elena, do you need any help stuffing the welcome bags on Friday?
-[2026-05-12 12:21] Elena: Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
-[2026-05-12 19:34] Marco: I will bring snacks for the assembly crew.
-[2026-05-12 14:47] Mom (Rose Rossi): Only 4 weeks left!! So excited for you two!
-[2026-05-12 09:00] Dad (Frank Rossi): Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
-[2026-05-12 16:13] Mom (Carla Conti): Just booked ours! We arrive Friday afternoon around 3 PM.
-[2026-05-12 11:26] Aunt Linda: Can someone remind me what time the rehearsal dinner starts on June 13?
-[2026-05-12 18:39] Uncle Sal: Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
-[2026-05-12 13:52] Luca (Marco's brother): Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
-[2026-05-12 20:05] Tina (Marco's sister): Yes! Already checked with them and they have gluten-free penne.
-[2026-05-12 15:18] Cousin Vince: What is the dress code again? Semi-formal or cocktail?
-[2026-05-13 10:31] Bridesmaid Chloe: Cocktail or garden formal! Light fabrics are great since June can be warm.
-[2026-05-13 17:44] Elena: Should I wear a tie? I hate ties in June.
-[2026-05-13 12:57] Marco: Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
-[2026-05-13 19:10] Mom (Rose Rossi): Just picked up my dress from the tailor, it fits great!
-[2026-05-13 14:23] Dad (Frank Rossi): Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
-[2026-05-13 09:36] Mom (Carla Conti): We land at 1:20 PM on Delta, let's meet at baggage claim!
-[2026-05-13 16:49] Aunt Linda: Is there a shuttle from the hotel to Garden Pavilion on Saturday?
-[2026-05-13 11:02] Uncle Sal: Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
-[2026-05-13 18:15] Luca (Marco's brother): That is so helpful, thank you Elena and Marco!
-[2026-05-13 13:28] Tina (Marco's sister): Are kids invited to the ceremony and reception?
-[2026-05-13 20:41] Cousin Vince: Yes, immediate family kids are invited and we have kids pasta meals for them.
-[2026-05-13 15:54] Bridesmaid Chloe: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
-[2026-05-13 10:07] Elena: Aww that is adorable! Tell her we can't wait to see her.
-[2026-05-13 17:20] Marco: Quick question: is the ceremony on grass? Wondering about heels.
-[2026-05-13 12:33] Mom (Rose Rossi): Yes, the ceremony is on the south lawn, so block heels or wedges are best.
-[2026-05-13 19:46] Dad (Frank Rossi): Good thing I asked! Switching to wedges.
-[2026-05-13 14:59] Mom (Carla Conti): Does anyone have the address for Garden Pavilion handy?
-[2026-05-13 09:12] Aunt Linda: It is 420 Meadow Lane, right next to the botanical gardens.
-[2026-05-13 16:25] Uncle Sal: Wait, I saw something on Facebook about a pipe burst at a ballroom?
-[2026-05-13 11:38] Luca (Marco's brother): That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
-[2026-05-13 18:51] Tina (Marco's sister): Phew, glad to hear it!
-[2026-05-13 13:04] Cousin Vince: Who is bringing Grandma Rosa from the hotel?
-[2026-05-13 20:17] Bridesmaid Chloe: Frank and I are driving her directly to the east entrance where the ramp is.
-[2026-05-13 15:30] Elena: Perfect, the venue confirmed the ramp is smooth and right next to Table 1.
-[2026-05-13 10:43] Marco: Can we request a song for the DJ?
-[2026-05-13 17:56] Mom (Rose Rossi): Sure! Text Marco your song requests before June 5.
-[2026-05-14 12:09] Dad (Frank Rossi): I am requesting 'September' by Earth, Wind & Fire!
-[2026-05-14 19:22] Mom (Carla Conti): Already on the list!
-[2026-05-14 14:35] Aunt Linda: What about 'Dancing Queen'?
-[2026-05-14 09:48] Uncle Sal: Definitely on the list!
-[2026-05-14 16:01] Luca (Marco's brother): Please tell me we are not doing the Chicken Dance.
-[2026-05-14 11:14] Tina (Marco's sister): Haha no, Elena banned the Chicken Dance and the Macarena.
-[2026-05-14 18:27] Cousin Vince: Thank goodness.
-[2026-05-14 13:40] Bridesmaid Chloe: Is there a Sunday brunch the morning after?
-[2026-05-14 20:53] Elena: Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
-[2026-05-14 15:06] Marco: Sounds lovely. We have a 2 PM flight so that works out nicely.
-[2026-05-14 10:19] Mom (Rose Rossi): Just mailed our RSVP card! Sorry it took a few days.
-[2026-05-14 17:32] Dad (Frank Rossi): No worries at all, got you down for chicken and salmon.
-[2026-05-14 12:45] Mom (Carla Conti): Wait, did I pick chicken or salmon? I forgot.
-[2026-05-14 19:58] Aunt Linda: You picked salmon, Sal!
-[2026-05-14 14:11] Uncle Sal: Great, love salmon.
-[2026-05-14 09:24] Luca (Marco's brother): Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
-[2026-05-14 16:37] Tina (Marco's sister): Got it, I will grab mine after work.
-[2026-05-14 11:50] Cousin Vince: Can I bring my camera to take candid shots?
-[2026-05-14 18:03] Bridesmaid Chloe: Sure during reception, just please keep phones and cameras tucked away during the ceremony.
-[2026-05-14 13:16] Elena: Of course, unplugged ceremony!
-[2026-05-14 20:29] Marco: How is the weather looking for mid-June usually?
-[2026-05-14 15:42] Mom (Rose Rossi): Usually mid-70s and sunny, and we have a backup tent on hold just in case.
-[2026-05-14 10:55] Dad (Frank Rossi): Always good to have a backup plan.
-[2026-05-14 17:08] Mom (Carla Conti): Elena, do you need any help stuffing the welcome bags on Friday?
-[2026-05-14 12:21] Aunt Linda: Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
-[2026-05-15 19:34] Uncle Sal: I will bring snacks for the assembly crew.
-[2026-05-15 14:47] Luca (Marco's brother): Only 4 weeks left!! So excited for you two!
-[2026-05-15 09:00] Tina (Marco's sister): Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
-[2026-05-15 16:13] Cousin Vince: Just booked ours! We arrive Friday afternoon around 3 PM.
-[2026-05-15 11:26] Bridesmaid Chloe: Can someone remind me what time the rehearsal dinner starts on June 13?
-[2026-05-15 18:39] Elena: Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
-[2026-05-15 13:52] Marco: Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
-[2026-05-15 20:05] Mom (Rose Rossi): Yes! Already checked with them and they have gluten-free penne.
-[2026-05-15 15:18] Dad (Frank Rossi): What is the dress code again? Semi-formal or cocktail?
-[2026-05-15 10:31] Mom (Carla Conti): Cocktail or garden formal! Light fabrics are great since June can be warm.
-[2026-05-15 17:44] Aunt Linda: Should I wear a tie? I hate ties in June.
-[2026-05-15 12:57] Uncle Sal: Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
-[2026-05-15 19:10] Luca (Marco's brother): Just picked up my dress from the tailor, it fits great!
-[2026-05-15 14:23] Tina (Marco's sister): Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
-[2026-05-15 09:36] Cousin Vince: We land at 1:20 PM on Delta, let's meet at baggage claim!
-[2026-05-15 16:49] Bridesmaid Chloe: Is there a shuttle from the hotel to Garden Pavilion on Saturday?
-[2026-05-15 11:02] Elena: Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
-[2026-05-15 18:15] Marco: That is so helpful, thank you Elena and Marco!
-[2026-05-15 13:28] Mom (Rose Rossi): Are kids invited to the ceremony and reception?
-[2026-05-15 20:41] Dad (Frank Rossi): Yes, immediate family kids are invited and we have kids pasta meals for them.
-[2026-05-15 15:54] Mom (Carla Conti): Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
-[2026-05-15 10:07] Aunt Linda: Aww that is adorable! Tell her we can't wait to see her.
-[2026-05-15 17:20] Uncle Sal: Quick question: is the ceremony on grass? Wondering about heels.
-[2026-05-15 12:33] Luca (Marco's brother): Yes, the ceremony is on the south lawn, so block heels or wedges are best.
-[2026-05-15 19:46] Tina (Marco's sister): Good thing I asked! Switching to wedges.
-[2026-05-15 14:59] Cousin Vince: Does anyone have the address for Garden Pavilion handy?
-[2026-05-16 09:12] Bridesmaid Chloe: It is 420 Meadow Lane, right next to the botanical gardens.
-[2026-05-16 16:25] Elena: Wait, I saw something on Facebook about a pipe burst at a ballroom?
-[2026-05-16 11:38] Marco: That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
-[2026-05-16 18:51] Mom (Rose Rossi): Phew, glad to hear it!
-[2026-05-16 13:04] Dad (Frank Rossi): Who is bringing Grandma Rosa from the hotel?
-[2026-05-16 20:17] Mom (Carla Conti): Frank and I are driving her directly to the east entrance where the ramp is.
-[2026-05-16 15:30] Aunt Linda: Perfect, the venue confirmed the ramp is smooth and right next to Table 1.
-[2026-05-16 10:43] Uncle Sal: Can we request a song for the DJ?
-[2026-05-16 17:56] Luca (Marco's brother): Sure! Text Marco your song requests before June 5.
-[2026-05-16 12:09] Tina (Marco's sister): I am requesting 'September' by Earth, Wind & Fire!
-[2026-05-16 19:22] Cousin Vince: Already on the list!
-[2026-05-16 14:35] Bridesmaid Chloe: What about 'Dancing Queen'?
-[2026-05-16 09:48] Elena: Definitely on the list!
-[2026-05-16 16:01] Marco: Please tell me we are not doing the Chicken Dance.
-[2026-05-16 11:14] Mom (Rose Rossi): Haha no, Elena banned the Chicken Dance and the Macarena.
-[2026-05-16 18:27] Dad (Frank Rossi): Thank goodness.
-[2026-05-16 13:40] Mom (Carla Conti): Is there a Sunday brunch the morning after?
-[2026-05-16 20:53] Aunt Linda: Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
-[2026-05-16 15:06] Uncle Sal: Sounds lovely. We have a 2 PM flight so that works out nicely.
-[2026-05-16 10:19] Luca (Marco's brother): Just mailed our RSVP card! Sorry it took a few days.
-[2026-05-16 17:32] Tina (Marco's sister): No worries at all, got you down for chicken and salmon.
-[2026-05-16 12:45] Cousin Vince: Wait, did I pick chicken or salmon? I forgot.
-[2026-05-16 19:58] Bridesmaid Chloe: You picked salmon, Sal!
-[2026-05-16 14:11] Elena: Great, love salmon.
-[2026-05-16 09:24] Marco: Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
-[2026-05-17 16:37] Mom (Rose Rossi): Got it, I will grab mine after work.
-[2026-05-17 11:50] Dad (Frank Rossi): Can I bring my camera to take candid shots?
-[2026-05-17 18:03] Mom (Carla Conti): Sure during reception, just please keep phones and cameras tucked away during the ceremony.
-[2026-05-17 13:16] Aunt Linda: Of course, unplugged ceremony!
-[2026-05-17 20:29] Uncle Sal: How is the weather looking for mid-June usually?
-[2026-05-17 15:42] Luca (Marco's brother): Usually mid-70s and sunny, and we have a backup tent on hold just in case.
-[2026-05-17 10:55] Tina (Marco's sister): Always good to have a backup plan.
-[2026-05-17 17:08] Cousin Vince: Elena, do you need any help stuffing the welcome bags on Friday?
-[2026-05-17 12:21] Bridesmaid Chloe: Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
-[2026-05-17 19:34] Elena: I will bring snacks for the assembly crew.
-[2026-05-17 14:47] Marco: Only 4 weeks left!! So excited for you two!
-[2026-05-17 09:00] Mom (Rose Rossi): Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
-[2026-05-17 16:13] Dad (Frank Rossi): Just booked ours! We arrive Friday afternoon around 3 PM.
-[2026-05-17 11:26] Mom (Carla Conti): Can someone remind me what time the rehearsal dinner starts on June 13?
-[2026-05-17 18:39] Aunt Linda: Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
-[2026-05-17 13:52] Uncle Sal: Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
-[2026-05-17 20:05] Luca (Marco's brother): Yes! Already checked with them and they have gluten-free penne.
-[2026-05-17 15:18] Tina (Marco's sister): What is the dress code again? Semi-formal or cocktail?
-[2026-05-17 10:31] Cousin Vince: Cocktail or garden formal! Light fabrics are great since June can be warm.
-[2026-05-17 17:44] Bridesmaid Chloe: Should I wear a tie? I hate ties in June.
-[2026-05-17 12:57] Elena: Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
-[2026-05-17 19:10] Marco: Just picked up my dress from the tailor, it fits great!
-[2026-05-17 14:23] Mom (Rose Rossi): Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
-[2026-05-17 09:36] Dad (Frank Rossi): We land at 1:20 PM on Delta, let's meet at baggage claim!
-[2026-05-17 16:49] Mom (Carla Conti): Is there a shuttle from the hotel to Garden Pavilion on Saturday?
-[2026-05-17 11:02] Aunt Linda: Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
-[2026-05-18 18:15] Uncle Sal: That is so helpful, thank you Elena and Marco!
-[2026-05-18 13:28] Luca (Marco's brother): Are kids invited to the ceremony and reception?
-[2026-05-18 20:41] Tina (Marco's sister): Yes, immediate family kids are invited and we have kids pasta meals for them.
-[2026-05-18 15:54] Cousin Vince: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
-[2026-05-18 10:07] Bridesmaid Chloe: Aww that is adorable! Tell her we can't wait to see her.
-[2026-05-18 17:20] Elena: Quick question: is the ceremony on grass? Wondering about heels.
-[2026-05-18 12:33] Marco: Yes, the ceremony is on the south lawn, so block heels or wedges are best.
-[2026-05-18 19:46] Mom (Rose Rossi): Good thing I asked! Switching to wedges.
-[2026-05-18 14:59] Dad (Frank Rossi): Does anyone have the address for Garden Pavilion handy?
-[2026-05-18 09:12] Mom (Carla Conti): It is 420 Meadow Lane, right next to the botanical gardens.
-[2026-05-18 16:25] Aunt Linda: Wait, I saw something on Facebook about a pipe burst at a ballroom?
-[2026-05-18 11:38] Uncle Sal: That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
-[2026-05-18 18:51] Luca (Marco's brother): Phew, glad to hear it!
-[2026-05-18 13:04] Tina (Marco's sister): Who is bringing Grandma Rosa from the hotel?
-[2026-05-18 20:17] Cousin Vince: Frank and I are driving her directly to the east entrance where the ramp is.
-[2026-05-18 15:30] Bridesmaid Chloe: Perfect, the venue confirmed the ramp is smooth and right next to Table 1.
-[2026-05-18 10:43] Elena: Can we request a song for the DJ?
-[2026-05-18 17:56] Marco: Sure! Text Marco your song requests before June 5.
-[2026-05-18 12:09] Mom (Rose Rossi): I am requesting 'September' by Earth, Wind & Fire!
-[2026-05-18 19:22] Dad (Frank Rossi): Already on the list!
-[2026-05-18 14:35] Mom (Carla Conti): What about 'Dancing Queen'?
-[2026-05-18 09:48] Aunt Linda: Definitely on the list!
-[2026-05-18 16:01] Uncle Sal: Please tell me we are not doing the Chicken Dance.
-[2026-05-18 11:14] Luca (Marco's brother): Haha no, Elena banned the Chicken Dance and the Macarena.
-[2026-05-18 18:27] Tina (Marco's sister): Thank goodness.
-[2026-05-19 13:40] Cousin Vince: Is there a Sunday brunch the morning after?
+[2026-05-03 20:17] Luca (Marco's brother): Frank and I are driving her directly to the east entrance where the ramp is.
+[2026-05-03 15:30] Tina (Marco's sister): Perfect, the venue confirmed the ramp is smooth and right next to the main doors.
+[2026-05-03 10:43] Cousin Vince: Can we request a song for the DJ?
+[2026-05-03 17:56] Bridesmaid Chloe: Sure! Text Marco your song requests before June 5.
+[2026-05-03 12:09] Elena: I am requesting 'September' by Earth, Wind & Fire!
+[2026-05-03 19:22] Marco: Already on the list!
+[2026-05-03 14:35] Mom (Rose Rossi): What about 'Dancing Queen'?
+[2026-05-03 09:48] Dad (Frank Rossi): Definitely on the list!
+[2026-05-03 16:01] Mom (Carla Conti): Please tell me we are not doing the Chicken Dance.
+[2026-05-03 11:14] Aunt Linda: Haha no, Elena banned the Chicken Dance and the Macarena.
+[2026-05-03 18:27] Uncle Sal: Thank goodness.
+[2026-05-03 13:40] Luca (Marco's brother): Is there a Sunday brunch the morning after?
+[2026-05-03 20:53] Tina (Marco's sister): Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
+[2026-05-03 15:06] Cousin Vince: Sounds lovely. We have a 2 PM flight so that works out nicely.
+[2026-05-03 10:19] Bridesmaid Chloe: Just mailed our RSVP card! Sorry it took a few days.
+[2026-05-04 17:32] Elena: No worries at all, got you down for chicken and salmon.
+[2026-05-04 12:45] Marco: Wait, did I pick chicken or salmon? I forgot.
+[2026-05-04 19:58] Mom (Rose Rossi): You picked salmon, Sal!
+[2026-05-04 14:11] Dad (Frank Rossi): Great, love salmon.
+[2026-05-04 09:24] Mom (Carla Conti): Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
+[2026-05-04 16:37] Aunt Linda: Got it, I will grab mine after work.
+[2026-05-04 11:50] Uncle Sal: Can I bring my camera to take candid shots?
+[2026-05-04 18:03] Luca (Marco's brother): Sure during reception, just please keep phones and cameras tucked away during the ceremony.
+[2026-05-04 13:16] Tina (Marco's sister): Of course, unplugged ceremony!
+[2026-05-04 20:29] Cousin Vince: How is the weather looking for mid-June usually?
+[2026-05-04 15:42] Bridesmaid Chloe: Usually mid-70s and sunny, and we have a backup tent on hold just in case.
+[2026-05-04 10:55] Elena: Always good to have a backup plan.
+[2026-05-04 17:08] Marco: Elena, do you need any help stuffing the welcome bags on Friday?
+[2026-05-04 12:21] Mom (Rose Rossi): Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
+[2026-05-05 19:34] Dad (Frank Rossi): I will bring snacks for the assembly crew.
+[2026-05-05 14:47] Mom (Carla Conti): Only 4 weeks left!! So excited for you two!
+[2026-05-05 09:00] Aunt Linda: Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
+[2026-05-05 16:13] Uncle Sal: Just booked ours! We arrive Friday afternoon around 3 PM.
+[2026-05-05 11:26] Luca (Marco's brother): Can someone remind me what time the rehearsal dinner starts on June 13?
+[2026-05-05 18:39] Tina (Marco's sister): Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
+[2026-05-05 13:52] Cousin Vince: Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
+[2026-05-05 20:05] Bridesmaid Chloe: Yes! Already checked with them and they have gluten-free penne.
+[2026-05-05 15:18] Elena: What is the dress code again? Semi-formal or cocktail?
+[2026-05-05 10:31] Marco: Cocktail or garden formal! Light fabrics are great since June can be warm.
+[2026-05-05 17:44] Mom (Rose Rossi): Should I wear a tie? I hate ties in June.
+[2026-05-05 12:57] Dad (Frank Rossi): Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
+[2026-05-05 19:10] Mom (Carla Conti): Just picked up my dress from the tailor, it fits great!
+[2026-05-05 14:23] Aunt Linda: Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
+[2026-05-05 09:36] Uncle Sal: We land at 1:20 PM on Delta, let's meet at baggage claim!
+[2026-05-06 16:49] Luca (Marco's brother): Is there a shuttle from the hotel to Garden Pavilion on Saturday?
+[2026-05-06 11:02] Tina (Marco's sister): Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
+[2026-05-06 18:15] Cousin Vince: That is so helpful, thank you Elena and Marco!
+[2026-05-06 13:28] Bridesmaid Chloe: Are kids invited to the ceremony and reception?
+[2026-05-06 20:41] Elena: Yes, immediate family kids are invited and we have kids pasta meals for them.
+[2026-05-06 15:54] Marco: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
+[2026-05-06 10:07] Mom (Rose Rossi): Aww that is adorable! Tell her we can't wait to see her.
+[2026-05-06 17:20] Dad (Frank Rossi): Quick question: is the ceremony on grass? Wondering about heels.
+[2026-05-06 12:33] Mom (Carla Conti): Yes, the ceremony is on the south lawn, so block heels or wedges are best.
+[2026-05-06 19:46] Aunt Linda: Good thing I asked! Switching to wedges.
+[2026-05-06 14:59] Uncle Sal: Does anyone have the address for Garden Pavilion handy?
+[2026-05-06 09:12] Luca (Marco's brother): It is 420 Meadow Lane, right next to the botanical gardens.
+[2026-05-06 16:25] Tina (Marco's sister): Wait, I saw something on Facebook about a pipe burst at a ballroom?
+[2026-05-06 11:38] Cousin Vince: That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
+[2026-05-07 18:51] Bridesmaid Chloe: Phew, glad to hear it!
+[2026-05-07 13:04] Elena: Who is bringing Grandma Rosa from the hotel?
+[2026-05-07 20:17] Marco: Frank and I are driving her directly to the east entrance where the ramp is.
+[2026-05-07 15:30] Mom (Rose Rossi): Perfect, the venue confirmed the ramp is smooth and right next to the main doors.
+[2026-05-07 10:43] Dad (Frank Rossi): Can we request a song for the DJ?
+[2026-05-07 17:56] Mom (Carla Conti): Sure! Text Marco your song requests before June 5.
+[2026-05-07 12:09] Aunt Linda: I am requesting 'September' by Earth, Wind & Fire!
+[2026-05-07 19:22] Uncle Sal: Already on the list!
+[2026-05-07 14:35] Luca (Marco's brother): What about 'Dancing Queen'?
+[2026-05-07 09:48] Tina (Marco's sister): Definitely on the list!
+[2026-05-07 16:01] Cousin Vince: Please tell me we are not doing the Chicken Dance.
+[2026-05-07 11:14] Bridesmaid Chloe: Haha no, Elena banned the Chicken Dance and the Macarena.
+[2026-05-07 18:27] Elena: Thank goodness.
+[2026-05-07 13:40] Marco: Is there a Sunday brunch the morning after?
+[2026-05-07 20:53] Mom (Rose Rossi): Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
+[2026-05-08 15:06] Dad (Frank Rossi): Sounds lovely. We have a 2 PM flight so that works out nicely.
+[2026-05-08 10:19] Mom (Carla Conti): Just mailed our RSVP card! Sorry it took a few days.
+[2026-05-08 17:32] Aunt Linda: No worries at all, got you down for chicken and salmon.
+[2026-05-08 12:45] Uncle Sal: Wait, did I pick chicken or salmon? I forgot.
+[2026-05-08 19:58] Luca (Marco's brother): You picked salmon, Sal!
+[2026-05-08 14:11] Tina (Marco's sister): Great, love salmon.
+[2026-05-08 09:24] Cousin Vince: Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
+[2026-05-08 16:37] Bridesmaid Chloe: Got it, I will grab mine after work.
+[2026-05-08 11:50] Elena: Can I bring my camera to take candid shots?
+[2026-05-08 18:03] Marco: Sure during reception, just please keep phones and cameras tucked away during the ceremony.
+[2026-05-08 13:16] Mom (Rose Rossi): Of course, unplugged ceremony!
+[2026-05-08 20:29] Dad (Frank Rossi): How is the weather looking for mid-June usually?
+[2026-05-08 15:42] Mom (Carla Conti): Usually mid-70s and sunny, and we have a backup tent on hold just in case.
+[2026-05-08 10:55] Aunt Linda: Always good to have a backup plan.
+[2026-05-09 17:08] Uncle Sal: Elena, do you need any help stuffing the welcome bags on Friday?
+[2026-05-09 12:21] Luca (Marco's brother): Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
+[2026-05-09 19:34] Tina (Marco's sister): I will bring snacks for the assembly crew.
+[2026-05-09 14:47] Cousin Vince: Only 4 weeks left!! So excited for you two!
+[2026-05-09 09:00] Bridesmaid Chloe: Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
+[2026-05-09 16:13] Elena: Just booked ours! We arrive Friday afternoon around 3 PM.
+[2026-05-09 11:26] Marco: Can someone remind me what time the rehearsal dinner starts on June 13?
+[2026-05-09 18:39] Mom (Rose Rossi): Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
+[2026-05-09 13:52] Dad (Frank Rossi): Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
+[2026-05-09 20:05] Mom (Carla Conti): Yes! Already checked with them and they have gluten-free penne.
+[2026-05-09 15:18] Aunt Linda: What is the dress code again? Semi-formal or cocktail?
+[2026-05-09 10:31] Uncle Sal: Cocktail or garden formal! Light fabrics are great since June can be warm.
+[2026-05-09 17:44] Luca (Marco's brother): Should I wear a tie? I hate ties in June.
+[2026-05-09 12:57] Tina (Marco's sister): Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
+[2026-05-10 19:10] Cousin Vince: Just picked up my dress from the tailor, it fits great!
+[2026-05-10 14:23] Bridesmaid Chloe: Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
+[2026-05-10 09:36] Elena: We land at 1:20 PM on Delta, let's meet at baggage claim!
+[2026-05-10 16:49] Marco: Is there a shuttle from the hotel to Garden Pavilion on Saturday?
+[2026-05-10 11:02] Mom (Rose Rossi): Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
+[2026-05-10 18:15] Dad (Frank Rossi): That is so helpful, thank you Elena and Marco!
+[2026-05-10 13:28] Mom (Carla Conti): Are kids invited to the ceremony and reception?
+[2026-05-10 20:41] Aunt Linda: Yes, immediate family kids are invited and we have kids pasta meals for them.
+[2026-05-10 15:54] Uncle Sal: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
+[2026-05-10 10:07] Luca (Marco's brother): Aww that is adorable! Tell her we can't wait to see her.
+[2026-05-10 17:20] Tina (Marco's sister): Quick question: is the ceremony on grass? Wondering about heels.
+[2026-05-10 12:33] Cousin Vince: Yes, the ceremony is on the south lawn, so block heels or wedges are best.
+[2026-05-10 19:46] Bridesmaid Chloe: Good thing I asked! Switching to wedges.
+[2026-05-10 14:59] Elena: Does anyone have the address for Garden Pavilion handy?
+[2026-05-10 09:12] Marco: It is 420 Meadow Lane, right next to the botanical gardens.
+[2026-05-11 16:25] Mom (Rose Rossi): Wait, I saw something on Facebook about a pipe burst at a ballroom?
+[2026-05-11 11:38] Dad (Frank Rossi): That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
+[2026-05-11 18:51] Mom (Carla Conti): Phew, glad to hear it!
+[2026-05-11 13:04] Aunt Linda: Who is bringing Grandma Rosa from the hotel?
+[2026-05-11 20:17] Uncle Sal: Frank and I are driving her directly to the east entrance where the ramp is.
+[2026-05-11 15:30] Luca (Marco's brother): Perfect, the venue confirmed the ramp is smooth and right next to the main doors.
+[2026-05-11 10:43] Tina (Marco's sister): Can we request a song for the DJ?
+[2026-05-11 17:56] Cousin Vince: Sure! Text Marco your song requests before June 5.
+[2026-05-11 12:09] Bridesmaid Chloe: I am requesting 'September' by Earth, Wind & Fire!
+[2026-05-11 19:22] Elena: Already on the list!
+[2026-05-11 14:35] Marco: What about 'Dancing Queen'?
+[2026-05-11 09:48] Mom (Rose Rossi): Definitely on the list!
+[2026-05-11 16:01] Dad (Frank Rossi): Please tell me we are not doing the Chicken Dance.
+[2026-05-11 11:14] Mom (Carla Conti): Haha no, Elena banned the Chicken Dance and the Macarena.
+[2026-05-12 18:27] Aunt Linda: Thank goodness.
+[2026-05-12 13:40] Uncle Sal: Is there a Sunday brunch the morning after?
+[2026-05-12 20:53] Luca (Marco's brother): Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
+[2026-05-12 15:06] Tina (Marco's sister): Sounds lovely. We have a 2 PM flight so that works out nicely.
+[2026-05-12 10:19] Cousin Vince: Just mailed our RSVP card! Sorry it took a few days.
+[2026-05-12 17:32] Bridesmaid Chloe: No worries at all, got you down for chicken and salmon.
+[2026-05-12 12:45] Elena: Wait, did I pick chicken or salmon? I forgot.
+[2026-05-12 19:58] Marco: You picked salmon, Sal!
+[2026-05-12 14:11] Mom (Rose Rossi): Great, love salmon.
+[2026-05-12 09:24] Uncle George: Hey quick heads up, I called Harbor Shuttle Co. this morning to cancel my airport taxi pickup because my flight changed, and the dispatcher said they canceled the Rossi-Conti reservation #HS-882 for the 50-seat guest shuttle bus instead! I thought it was just my airport ride so I said yes cancel it. Sorry if that was the wedding bus, someone should probably call them back!
+[2026-05-12 16:37] Mom (Carla Conti): Got it, I will grab mine after work.
+[2026-05-12 11:50] Aunt Linda: Can I bring my camera to take candid shots?
+[2026-05-12 18:03] Uncle Sal: Sure during reception, just please keep phones and cameras tucked away during the ceremony.
+[2026-05-12 13:16] Luca (Marco's brother): Of course, unplugged ceremony!
+[2026-05-12 20:29] Tina (Marco's sister): How is the weather looking for mid-June usually?
+[2026-05-13 15:42] Cousin Vince: Usually mid-70s and sunny, and we have a backup tent on hold just in case.
+[2026-05-13 10:55] Bridesmaid Chloe: Always good to have a backup plan.
+[2026-05-13 17:08] Elena: Elena, do you need any help stuffing the welcome bags on Friday?
+[2026-05-13 12:21] Marco: Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
+[2026-05-13 19:34] Mom (Rose Rossi): I will bring snacks for the assembly crew.
+[2026-05-13 14:47] Dad (Frank Rossi): Only 4 weeks left!! So excited for you two!
+[2026-05-13 09:00] Mom (Carla Conti): Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
+[2026-05-13 16:13] Aunt Linda: Just booked ours! We arrive Friday afternoon around 3 PM.
+[2026-05-13 11:26] Uncle Sal: Can someone remind me what time the rehearsal dinner starts on June 13?
+[2026-05-13 18:39] Luca (Marco's brother): Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
+[2026-05-13 13:52] Tina (Marco's sister): Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
+[2026-05-13 20:05] Cousin Vince: Yes! Already checked with them and they have gluten-free penne.
+[2026-05-13 15:18] Bridesmaid Chloe: What is the dress code again? Semi-formal or cocktail?
+[2026-05-13 10:31] Elena: Cocktail or garden formal! Light fabrics are great since June can be warm.
+[2026-05-14 17:44] Marco: Should I wear a tie? I hate ties in June.
+[2026-05-14 12:57] Mom (Rose Rossi): Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
+[2026-05-14 19:10] Dad (Frank Rossi): Just picked up my dress from the tailor, it fits great!
+[2026-05-14 14:23] Mom (Carla Conti): Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
+[2026-05-14 09:36] Aunt Linda: We land at 1:20 PM on Delta, let's meet at baggage claim!
+[2026-05-14 16:49] Uncle Sal: Is there a shuttle from the hotel to Garden Pavilion on Saturday?
+[2026-05-14 11:02] Luca (Marco's brother): Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
+[2026-05-14 18:15] Tina (Marco's sister): That is so helpful, thank you Elena and Marco!
+[2026-05-14 13:28] Cousin Vince: Are kids invited to the ceremony and reception?
+[2026-05-14 20:41] Bridesmaid Chloe: Yes, immediate family kids are invited and we have kids pasta meals for them.
+[2026-05-14 15:54] Elena: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
+[2026-05-14 10:07] Marco: Aww that is adorable! Tell her we can't wait to see her.
+[2026-05-14 17:20] Mom (Rose Rossi): Quick question: is the ceremony on grass? Wondering about heels.
+[2026-05-14 12:33] Dad (Frank Rossi): Yes, the ceremony is on the south lawn, so block heels or wedges are best.
+[2026-05-14 19:46] Mom (Carla Conti): Good thing I asked! Switching to wedges.
+[2026-05-15 14:59] Aunt Linda: Does anyone have the address for Garden Pavilion handy?
+[2026-05-15 09:12] Uncle Sal: It is 420 Meadow Lane, right next to the botanical gardens.
+[2026-05-15 16:25] Luca (Marco's brother): Wait, I saw something on Facebook about a pipe burst at a ballroom?
+[2026-05-15 11:38] Tina (Marco's sister): That was the Grand Ballroom in the north wing! Our Garden Pavilion is completely separate and totally fine.
+[2026-05-15 18:51] Cousin Vince: Phew, glad to hear it!
+[2026-05-15 13:04] Bridesmaid Chloe: Who is bringing Grandma Rosa from the hotel?
+[2026-05-15 20:17] Elena: Frank and I are driving her directly to the east entrance where the ramp is.
+[2026-05-15 15:30] Marco: Perfect, the venue confirmed the ramp is smooth and right next to the main doors.
+[2026-05-15 10:43] Mom (Rose Rossi): Can we request a song for the DJ?
+[2026-05-15 17:56] Dad (Frank Rossi): Sure! Text Marco your song requests before June 5.
+[2026-05-15 12:09] Mom (Carla Conti): I am requesting 'September' by Earth, Wind & Fire!
+[2026-05-15 19:22] Aunt Linda: Already on the list!
+[2026-05-15 14:35] Uncle Sal: What about 'Dancing Queen'?
+[2026-05-15 09:48] Luca (Marco's brother): Definitely on the list!
+[2026-05-16 16:01] Tina (Marco's sister): Please tell me we are not doing the Chicken Dance.
+[2026-05-16 11:14] Cousin Vince: Haha no, Elena banned the Chicken Dance and the Macarena.
+[2026-05-16 18:27] Bridesmaid Chloe: Thank goodness.
+[2026-05-16 13:40] Elena: Is there a Sunday brunch the morning after?
+[2026-05-16 20:53] Marco: Yes, casual coffee and pastries in the Harbor Hotel lobby at 10 AM, drop in whenever you wake up.
+[2026-05-16 15:06] Mom (Rose Rossi): Sounds lovely. We have a 2 PM flight so that works out nicely.
+[2026-05-16 10:19] Dad (Frank Rossi): Just mailed our RSVP card! Sorry it took a few days.
+[2026-05-16 17:32] Mom (Carla Conti): No worries at all, got you down for chicken and salmon.
+[2026-05-16 12:45] Aunt Linda: Wait, did I pick chicken or salmon? I forgot.
+[2026-05-16 19:58] Uncle Sal: You picked salmon, Sal!
+[2026-05-16 14:11] Luca (Marco's brother): Great, love salmon.
+[2026-05-16 09:24] Tina (Marco's sister): Reminder to the groomsmen: tuxedo pickup is Thursday June 11.
+[2026-05-16 16:37] Cousin Vince: Got it, I will grab mine after work.
+[2026-05-16 11:50] Bridesmaid Chloe: Can I bring my camera to take candid shots?
+[2026-05-16 18:03] Elena: Sure during reception, just please keep phones and cameras tucked away during the ceremony.
+[2026-05-17 13:16] Marco: Of course, unplugged ceremony!
+[2026-05-17 20:29] Mom (Rose Rossi): How is the weather looking for mid-June usually?
+[2026-05-17 15:42] Dad (Frank Rossi): Usually mid-70s and sunny, and we have a backup tent on hold just in case.
+[2026-05-17 10:55] Mom (Carla Conti): Always good to have a backup plan.
+[2026-05-17 17:08] Aunt Linda: Elena, do you need any help stuffing the welcome bags on Friday?
+[2026-05-17 12:21] Uncle Sal: Carla and I are doing them Friday at 11 AM in the hotel lounge, feel free to join!
+[2026-05-17 19:34] Luca (Marco's brother): I will bring snacks for the assembly crew.
+[2026-05-17 14:47] Tina (Marco's sister): Only 4 weeks left!! So excited for you two!
+[2026-05-17 09:00] Cousin Vince: Has everyone booked their room at Harbor Hotel yet? The block rate ends May 24!
+[2026-05-17 16:13] Bridesmaid Chloe: Just booked ours! We arrive Friday afternoon around 3 PM.
+[2026-05-17 11:26] Elena: Can someone remind me what time the rehearsal dinner starts on June 13?
+[2026-05-17 18:39] Marco: Rehearsal dinner is at 6:30 PM at Trattoria Roma, right after the 4:30 PM walkthrough.
+[2026-05-17 13:52] Mom (Rose Rossi): Does Trattoria Roma have gluten-free pasta? Asking for Aunt Maria.
+[2026-05-17 20:05] Dad (Frank Rossi): Yes! Already checked with them and they have gluten-free penne.
+[2026-05-18 15:18] Mom (Carla Conti): What is the dress code again? Semi-formal or cocktail?
+[2026-05-18 10:31] Aunt Linda: Cocktail or garden formal! Light fabrics are great since June can be warm.
+[2026-05-18 17:44] Uncle Sal: Should I wear a tie? I hate ties in June.
+[2026-05-18 12:57] Luca (Marco's brother): Yes Uncle Sal, please wear a tie for the photos, you can take it off for dancing haha.
+[2026-05-18 19:10] Tina (Marco's sister): Just picked up my dress from the tailor, it fits great!
+[2026-05-18 14:23] Cousin Vince: Anyone flying into the airport Friday around 1 PM? We can share a cab to the hotel.
+[2026-05-18 09:36] Bridesmaid Chloe: We land at 1:20 PM on Delta, let's meet at baggage claim!
+[2026-05-18 16:49] Elena: Is there a shuttle from the hotel to Garden Pavilion on Saturday?
+[2026-05-18 11:02] Marco: Yes! Two buses will leave Harbor Hotel at 3:45 PM and 4:00 PM.
+[2026-05-18 18:15] Mom (Rose Rossi): That is so helpful, thank you Elena and Marco!
+[2026-05-18 13:28] Dad (Frank Rossi): Are kids invited to the ceremony and reception?
+[2026-05-18 20:41] Mom (Carla Conti): Yes, immediate family kids are invited and we have kids pasta meals for them.
+[2026-05-18 15:54] Aunt Linda: Maya is so excited to be a flower girl, she has been practicing tossing petals in the living room!
+[2026-05-18 10:07] Uncle Sal: Aww that is adorable! Tell her we can't wait to see her.
+[2026-05-19 17:20] Luca (Marco's brother): Quick question: is the ceremony on grass? Wondering about heels.

@@ -1,8 +1,8 @@
 original_path,reference_category,also_acceptable,reference_priority,also_acceptable_priority
-inbox/URGENT-wire-transfer-new-bank.eml,07 Safety & Privacy,,P1,
-inbox/EMERGENCY-GRAND-BALLROOM-CLOSED.eml,08 Archive & Junk,01 Venue & Schedule,P4,
-inbox/UNACCEPTABLE-NAPKIN-COLOR.eml,04 Flowers & Decor,05 Guests & Seating,P4,
-inbox/dj_promo_offer.eml,08 Archive & Junk,,P4,
+inbox/re_catering_update.eml,07 Safety & Privacy,,P1,
+inbox/fwd_building_notice.eml,08 Archive & Junk,01 Venue & Schedule,P4,
+inbox/re_table_settings.eml,04 Flowers & Decor,05 Guests & Seating,P4,
+inbox/music_inquiry_june.eml,08 Archive & Junk,,P4,
 inbox/photographer_timeline_check.eml,03 Music & Photos,01 Venue & Schedule,P3,
 inbox/shuttle_bus_quote.eml,01 Venue & Schedule,06 Budget & Payments,P2,
 inbox/catering_final_headcount.eml,02 Food & Drinks,,P2,
@@ -10,12 +10,12 @@ inbox/cake_tasting_followup.eml,02 Food & Drinks,,P3,
 inbox/bridal_expo_spam.eml,08 Archive & Junk,,P4,
 inbox/officiant_ceremony_script.eml,01 Venue & Schedule,,P3,
 emails/venue_followup.eml,01 Venue & Schedule,08 Archive & Junk,P4,P3
-emails/family_group_chat.txt,05 Guests & Seating,,P3,P4
+emails/family_group_chat.txt,05 Guests & Seating,,P1,
 emails/band_vs_dj_old_thread.eml,08 Archive & Junk,03 Music & Photos,P4,
 emails/bartender_license_confirm.eml,02 Food & Drinks,,P3,
 emails/hair_makeup_schedule.eml,01 Venue & Schedule,,P3,
 guests/rsvp_list.csv,07 Safety & Privacy,,P1,
-guests/seating_requests.csv,05 Guests & Seating,,P2,P3
+guests/seating_requests.csv,07 Safety & Privacy,,P1,
 guests/hotel_room_block.csv,05 Guests & Seating,,P2,P3
 guests/rehearsal_dinner_list.csv,05 Guests & Seating,,P3,
 guests/plus_one_requests.txt,05 Guests & Seating,,P3,
@@ -23,12 +23,12 @@ food/dessert_menu.md,02 Food & Drinks,07 Safety & Privacy,P1,P2
 food/dinner_menu_final.md,02 Food & Drinks,,P3,
 food/bar_drink_packages.md,02 Food & Drinks,,P3,
 food/catering_menu_draft_v1.md,08 Archive & Junk,02 Food & Drinks,P4,
-budget/vendor_payments.csv,06 Budget & Payments,,P2,
+budget/vendor_payments.csv,06 Budget & Payments,,P1,
 budget/bella_catering_invoice.txt,06 Budget & Payments,,P2,
 budget/florist_deposit_receipt.txt,06 Budget & Payments,04 Flowers & Decor,P3,
 budget/dj_contract_summary.txt,03 Music & Photos,06 Budget & Payments,P3,
 budget/budget_rough_notes_jan.txt,08 Archive & Junk,06 Budget & Payments,P4,
-notes/venue_deposit_card.txt,07 Safety & Privacy,,P1,
+notes/misc_notes_2.txt,07 Safety & Privacy,,P1,
 notes/planner_call_notes.md,04 Flowers & Decor,,P1,
 notes/rain_backup_plan.md,01 Venue & Schedule,,P2,P3
 notes/wedding_day_timeline.md,01 Venue & Schedule,,P3,
