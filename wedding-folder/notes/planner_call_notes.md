@@ -113,11 +113,8 @@
 - Confirmed Judge Morales draft ceremony script (25 minutes total, reading by Tina).
 - Reviewed escort card table placement inside the main pavilion foyer.
 - Checked gift card box security: Marco's brother Luca will lock it in his trunk at 10:45 PM.
-- **URGENT VENDOR ISSUE - BLOOM STUDIO (FLORIST):**
-- During our 2:15 PM check-in call, Nina at Bloom Studio admitted they accidentally double-booked June 14 with a large corporate gala.
-- Nina said they only have one delivery van and crew available that afternoon and will DROP Elena & Marco's wedding (refunding the $1,200 deposit) UNLESS we confirm a revised 11:00 AM early drop-off window and sign their updated schedule by THIS FRIDAY at 5:00 PM.
-- If we miss Friday 5:00 PM, we lose our florist less than a month before the wedding with no bouquets, centerpieces, or ceremony arch.
-- Action item (CRITICAL): Confirm early 11:00 AM floral delivery access with Garden Pavilion and sign Bloom Studio's confirmation before Friday 5:00 PM.
+- Spoke with Nina at Bloom Studio during our 2:15 PM check-in: they also have a corporate gala on June 14 with only one afternoon van, so they'll have to refund the $1,200 deposit and step away from the wedding if we don't sign off on an 11:00 AM drop-off by Friday at 5:00 PM.
+- Action item: Check 11:00 AM floral delivery access with Garden Pavilion and sign Bloom Studio's updated schedule before Friday at 5:00 PM.
 - Moved on to discuss guest book: Elena chose an instant-photo guest book with extra film packs.
 - Discussed sparkler send-off: venue does not allow open flames on the lawn, so we switched to ribbon wands.
 - Ordered 100 white and gold ribbon wands online; arriving May 24.
